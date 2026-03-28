@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Satyam Gupta · Developer & AI Enthusiast</title>
+    <meta name="description"
+        content="Portfolio of Satyam Gupta — B.Tech CSE (AI/ML) student, full-stack developer, and machine learning enthusiast.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Ambient Orbs -->
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot" id="cursorDot"></div>
+    <div class="cursor-ring" id="cursorRing"></div>
+
+    <!-- ═══ NAVIGATION ═══ -->
+    <nav class="nav">
+        <div class="nav-logo">satyam<span>.</span></div>
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#journey">Journey</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <a href="mailto:satyamguptaishere@gmail.com" class="nav-cta">Let's Talk</a>
+    </nav>
+
+    <!-- ═══ 1. HERO ═══ -->
+    <section class="hero" id="home">
+        <div class="hero-inner">
+            <div>
+                <div class="hero-badge"><span class="dot"></span> Open to Opportunities</div>
+                <h1>I build things<br>that <span class="gradient">think.</span></h1>
+                <p class="hero-desc">Hey, I'm Satyam — a B.Tech CSE (AI/ML) undergrad at PIET. I blend full-stack
+                    development with machine learning to create intelligent, production-ready digital experiences.</p>
+                <div class="hero-actions">
+                    <a href="#projects" class="btn btn-fill">View Projects →</a>
+                    <a href="resume.pdf" download class="btn btn-ghost">📄 Download Resume</a>
+                    <a href="#contact" class="btn btn-ghost">Get in Touch</a>
+                </div>
+            </div>
+
+            <div class="hero-bento">
+                <div class="hero-card">
+                    <div class="hc-icon">🧠</div>
+                    <div class="hc-val">AI/ML</div>
+                    <div class="hc-label">Specialization</div>
+                </div>
+                <div class="hero-card">
+                    <div class="hc-icon">🚀</div>
+                    <div class="hc-val">3+</div>
+                    <div class="hc-label">Projects Shipped</div>
+                </div>
+                <div class="hero-card">
+                    <div class="hc-icon">🏆</div>
+                    <div class="hc-val">1st</div>
+                    <div class="hc-label">AI Prompt Competition</div>
+                </div>
+                <div class="hero-card">
+                    <div class="hc-icon">🌐</div>
+                    <div class="hc-val">Web</div>
+                    <div class="hc-label">Full-Stack Dev</div>
+                </div>
+                <div class="hero-card span-2">
+                    <div class="hc-marquee">
+                        <div class="hc-marquee-inner">
+                            <span class="tag">Python</span>
+                            <span class="tag">TypeScript</span>
+                            <span class="tag">Machine Learning</span>
+                            <span class="tag">React</span>
+                            <span class="tag">C</span>
+                            <span class="tag">SQL</span>
+                            <span class="tag">Git</span>
+                            <span class="tag">HTML/CSS</span>
+                            <span class="tag">JavaScript</span>
+                            <!-- Duplicate for seamless loop -->
+                            <span class="tag">Python</span>
+                            <span class="tag">TypeScript</span>
+                            <span class="tag">Machine Learning</span>
+                            <span class="tag">React</span>
+                            <span class="tag">C</span>
+                            <span class="tag">SQL</span>
+                            <span class="tag">Git</span>
+                            <span class="tag">HTML/CSS</span>
+                            <span class="tag">JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══ 2. ABOUT ═══ -->
+    <section id="about">
+        <div class="sr">
+            <p class="section-label">About Me</p>
+        </div>
+        <div class="sr">
+            <h2 class="section-title">Developer, tinkerer,<br><em>and eternal learner.</em></h2>
+        </div>
+        <div class="about-grid stagger">
+            <div class="about-card sr">
+                <div class="icon ic-purple">💻</div>
+                <h3>Full-Stack Developer</h3>
+                <p>Building end-to-end applications from React frontends to Python backends, with a passion for clean
+                    architecture and interactive UIs.</p>
+            </div>
+            <div class="about-card sr">
+                <div class="icon ic-cyan">🤖</div>
+                <h3>ML Enthusiast</h3>
+                <p>Training models, engineering prompts, and exploring neural networks. Won my first AI prompt
+                    engineering competition in my freshman year.</p>
+            </div>
+            <div class="about-card sr">
+                <div class="icon ic-pink">🧩</div>
+                <h3>Problem Solver</h3>
+                <p>Passionate about tackling complex challenges — from optimizing algorithms to designing intuitive user
+                    experiences that delight users.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══ 3. PROJECTS ═══ -->
+    <section id="projects">
+        <div class="sr">
+            <p class="section-label">Projects</p>
+        </div>
+        <div class="sr">
+            <h2 class="section-title">Selected work <em>I'm proud of.</em></h2>
+        </div>
+        <div class="projects-grid stagger">
+
+            <!-- Featured: Car Dealership 2.0 -->
+            <a href="https://github.com/CodeSaty/car-delership-2.0" target="_blank" class="project-card featured sr">
+                <div style="overflow:hidden;">
+                    <img src="https://images.unsplash.com/photo-1553440569-bcc63803a83d?auto=format&fit=crop&q=80&w=800"
+                        alt="Aura Drive" class="project-thumb">
+                </div>
+                <div class="project-body">
+                    <span class="project-label">Featured · Full-Stack</span>
+                    <h3>Aura Drive: Dealership 2.0</h3>
+                    <p>A complete car dealership platform with custom UI, inventory management system, and an
+                        interactive Sketchfab 3D model viewer for immersive vehicle exploration.</p>
+                    <div class="tags">
+                        <span class="tag">TypeScript</span>
+                        <span class="tag">Python</span>
+                        <span class="tag">Sketchfab 3D</span>
+                        <span class="tag">React</span>
+                    </div>
+                    <span class="project-link">View on GitHub →</span>
+                </div>
+            </a>
+
+            <!-- DBMS -->
+            <a href="https://github.com/CodeSaty" target="_blank" class="project-card sr">
+                <div style="overflow:hidden;">
+                    <img src="https://images.unsplash.com/photo-1544383835-bda2bc66a55d?auto=format&fit=crop&q=80&w=600"
+                        alt="Database Management System" class="project-thumb">
+                </div>
+                <div class="project-body">
+                    <span class="project-label">Backend · Database</span>
+                    <h3>Database Management System</h3>
+                    <p>A Python-based DBMS built for managing car dealership data — featuring CRUD operations, query
+                        optimization, and structured data storage.</p>
+                    <div class="tags">
+                        <span class="tag">Python</span>
+                        <span class="tag">SQL</span>
+                        <span class="tag">CLI</span>
+                    </div>
+                    <span class="project-link">View on GitHub →</span>
+                </div>
+            </a>
+
+            <!-- AI Prompt Master -->
+            <div class="project-card sr">
+                <div style="overflow:hidden;">
+                    <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&q=80&w=600"
+                        alt="AI Prompt Master" class="project-thumb">
+                </div>
+                <div class="project-body">
+                    <span class="project-label">AI · Competition Winner 🏆</span>
+                    <h3>AI Prompt Master</h3>
+                    <p>Won a competitive AI prompt engineering challenge by crafting precise, creative prompts that
+                        outperformed other participants in generating accurate outputs.</p>
+                    <div class="tags">
+                        <span class="tag">Prompt Engineering</span>
+                        <span class="tag">AI/ML</span>
+                        <span class="tag">GPT</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══ 4. SKILLS ═══ -->
+    <section id="skills">
+        <div class="sr">
+            <p class="section-label">Skills</p>
+        </div>
+        <div class="sr">
+            <h2 class="section-title">My toolkit <em>& technologies.</em></h2>
+        </div>
+        <div class="skills-row stagger">
+            <div class="skill-chip sr">
+                <div class="emoji">🐍</div>
+                <div class="name">Python</div>
+            </div>
+            <div class="skill-chip sr">
+                <div class="emoji">⚡</div>
+                <div class="name">TypeScript</div>
+            </div>
+            <div class="skill-chip sr">
+                <div class="emoji">🧠</div>
+                <div class="name">ML</div>
+            </div>
+            <div class="skill-chip sr">
+                <div class="emoji">⚛️</div>
+                <div class="name">React</div>
+            </div>
+            <div class="skill-chip sr">
+                <div class="emoji">🔷</div>
+                <div class="name">C</div>
+            </div>
+            <div class="skill-chip sr">
+                <div class="emoji">🗄️</div>
+                <div class="name">SQL</div>
+            </div>
+            <div class="skill-chip sr">
+                <div class="emoji">🌐</div>
+                <div class="name">HTML/CSS</div>
+            </div>
+            <div class="skill-chip sr">
+                <div class="emoji">📜</div>
+                <div class="name">JavaScript</div>
+            </div>
+            <div class="skill-chip sr">
+                <div class="emoji">🔀</div>
+                <div class="name">Git</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══ 5. JOURNEY ═══ -->
+    <section id="journey">
+        <div class="sr">
+            <p class="section-label">Journey</p>
+        </div>
+        <div class="sr">
+            <h2 class="section-title">Where I've been <em>& where I'm headed.</em></h2>
+        </div>
+        <div class="timeline stagger">
+            <div class="timeline-item sr">
+                <div class="timeline-year">2025 — Present</div>
+                <h3>B.Tech CSE (AI/ML) · PIET</h3>
+                <p>First-year undergrad specializing in Artificial Intelligence & Machine Learning. Deep-diving into
+                    neural networks, scalable backends, and prompt engineering.</p>
+            </div>
+            <div class="timeline-item sr">
+                <div class="timeline-year">2025</div>
+                <h3>AI Prompt Competition Winner 🏆</h3>
+                <p>Won a college-level AI prompt engineering competition, demonstrating creative problem-solving and a
+                    deep understanding of language model capabilities.</p>
+            </div>
+            <div class="timeline-item sr">
+                <div class="timeline-year">2024</div>
+                <h3>Shipped First Full-Stack App 🚀</h3>
+                <p>Built and deployed Aura Drive, a full-stack car dealership platform with 3D model viewing, custom UI,
+                    and a Python backend.</p>
+            </div>
+            <div class="timeline-item sr">
+                <div class="timeline-year">2024</div>
+                <h3>Started Full-Stack Development</h3>
+                <p>Began building production-grade web applications, learning TypeScript, React, Python backends, and
+                    database management systems.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══ 6. CONTACT ═══ -->
+    <section id="contact">
+        <div class="sr">
+            <p class="section-label">Contact</p>
+        </div>
+        <div class="sr">
+            <h2 class="section-title">Let's build <em>something together.</em></h2>
+        </div>
+        <div class="contact-wrap">
+            <form class="contact-form sr"
+                onsubmit="event.preventDefault(); alert('Message sent! (Connect to Formspree for real delivery)')">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <textarea placeholder="Your Message..." required></textarea>
+                <button class="btn btn-fill" type="submit">Send Message →</button>
+            </form>
+            <div class="contact-links stagger">
+                <a href="https://github.com/CodeSaty" target="_blank" class="contact-card sr">
+                    <div class="cc-icon ic-purple">🐙</div>
+                    <div>
+                        <div class="cc-title">GitHub</div>
+                        <div class="cc-sub">@CodeSaty</div>
+                    </div>
+                </a>
+                <a href="https://www.linkedin.com/in/satyamguptahere" target="_blank" class="contact-card sr">
+                    <div class="cc-icon ic-cyan">💼</div>
+                    <div>
+                        <div class="cc-title">LinkedIn</div>
+                        <div class="cc-sub">satyamguptahere</div>
+                    </div>
+                </a>
+                <a href="mailto:satyamguptaishere@gmail.com" class="contact-card sr">
+                    <div class="cc-icon ic-pink">✉️</div>
+                    <div>
+                        <div class="cc-title">Email</div>
+                        <div class="cc-sub">satyamguptaishere@gmail.com</div>
+                    </div>
+                </a>
+                <a href="https://www.instagram.com/__satyam.gupta__" target="_blank" class="contact-card sr">
+                    <div class="cc-icon" style="background:rgba(255,100,50,0.15)">📸</div>
+                    <div>
+                        <div class="cc-title">Instagram</div>
+                        <div class="cc-sub">@__satyam.gupta__</div>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        Built with <span>♥</span> by Satyam Gupta · © 2025
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
